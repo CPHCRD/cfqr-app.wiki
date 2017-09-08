@@ -1,5 +1,3 @@
-# Architecture
-
 This document describes the principles behind the application available on this repository.
 
 You can find sections about the following topics:
