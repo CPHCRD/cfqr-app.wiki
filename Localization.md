@@ -1,0 +1,3 @@
+In order to translate application parts, simply copy the strings you want to translate from [app/i18n/en-US.json](https://github.com/CFQR/cfqr-app/blob/master/app/i18n/en-US.json) to your [language culture](https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx) json file.
+
+If the desired language file is missing, create a new `.json` file and add the language configuration on [app/config/i18n.json](https://github.com/CFQR/cfqr-app/blob/master/app/config/i18n.json).
